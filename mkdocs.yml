@@ -1,7 +1,7 @@
 
 site_name: GRC Portfolio
 site_description: Governance, Risk, Compliance and Cybersecurity Portfolio
-site_url: https://LSDubose.github.io/git-grc-portfolio/
+site_url: https://NMorandais.github.io/git-grc-portfolio/
 
 theme:
   name: material
@@ -9,9 +9,9 @@ theme:
     text: Inter
     code: IBM Plex Mono
   palette:
-    - scheme: slate
-      primary: custom
-      accent: custom
+    - scheme: default
+      primary: blue grey
+      accent: teal
   features:
     - navigation.instant
     - navigation.tracking
@@ -27,13 +27,40 @@ theme:
 extra_css:
   - css/custom.css
 
+
 nav:
   - Français:
       - Accueil: index.md
+      - Gouvernance:
+          - ISO 27001: governance/iso27001.md
+          - PSSI: governance/pssi.md
+      - Gestion des risques:
+          - EBIOS RM: risk/ebios-rm.md
+          - Analyse de risques: risk/risk-analysis.md
+      - Conformité:
+          - NIS2: compliance/nis2.md
+          - DORA: compliance/dora.md
+          - RGPD: compliance/rgpd.md
+          - HDS: compliance/hds.md
+      - Automatisation GRC: automation/index.md
       - Templates: templates.md
+
   - English:
       - Home: en/index.md
+      - Governance:
+          - ISO 27001: en/governance/iso27001.md
+          - Security Policy: en/governance/pssi.md
+      - Risk Management:
+          - EBIOS RM: en/risk/ebios-rm.md
+          - Risk Assessment: en/risk/risk-analysis.md
+      - Compliance:
+          - NIS2: en/compliance/nis2.md
+          - DORA: en/compliance/dora.md
+          - GDPR: en/compliance/gdpr.md
+          - HDS: en/compliance/hds.md
+      - GRC Automation: en/automation/index.md
       - Templates: en/templates.md
+
 
 markdown_extensions:
   - admonition

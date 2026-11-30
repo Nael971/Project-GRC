@@ -1,41 +1,47 @@
+
 /* ---------------------------------------------------------
-   LaMeisha DuBose — GRC Portfolio
-   Matched to the ldubose.com palette: near-black, indigo accent,
-   Space Grotesk display / Inter body.
+   GRC Portfolio — Minimal & editorial identity
+   Off-white / slate / sage
 --------------------------------------------------------- */
 
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap');
 
-[data-md-color-scheme="slate"] {
-  --md-primary-fg-color:         #0A0A0F;
-  --md-primary-fg-color--light:  #13151E;
-  --md-primary-fg-color--dark:   #0A0A0F;
-  --md-primary-bg-color:         #0A0A0F;
-  --md-accent-fg-color:          #4F6EF7;
-  --md-accent-fg-color--transparent: rgba(79, 110, 247, 0.12);
-  --md-default-bg-color:         #0A0A0F;
-  --md-default-fg-color:         #F0F2FF;
-  --md-default-fg-color--light:  #6B7280;
-  --md-default-fg-color--lighter:#6B7280;
-  --md-typeset-a-color:          #4F6EF7;
-  --md-code-bg-color:            #13151E;
-  --md-code-fg-color:            #F0F2FF;
-  --md-footer-bg-color:          #0F1117;
-  --md-footer-fg-color:          #F0F2FF;
+:root {
+  --grc-bg: #F7F7F5;
+  --grc-surface: #FFFFFF;
+  --grc-ink: #1F2933;
+  --grc-muted: #647381;
+  --grc-accent: #55766B;
+  --grc-accent-soft: #E8EFEC;
+  --grc-border: #DDE3E1;
 }
 
-body, .md-typeset {
-  font-family: "Inter", -apple-system, sans-serif;
-  font-size: 0.72rem;
-  line-height: 1.7;
-  background-color: #0A0A0F;
+/* Global */
+
+body,
+.md-typeset {
+  font-family: "Inter", sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.8;
 }
 
-.md-typeset code, .md-typeset pre, .md-typeset kbd {
+.md-main,
+.md-content {
+  background: var(--grc-bg);
+}
+
+.md-typeset {
+  color: var(--grc-ink);
+}
+
+.md-typeset code,
+.md-typeset pre,
+.md-typeset kbd {
   font-family: "IBM Plex Mono", monospace;
 }
 
-/* Space Grotesk for all display type, matching the hero/section-title style */
+/* Typography */
+
 .md-typeset h1,
 .md-typeset h2,
 .md-typeset h3,
@@ -46,141 +52,172 @@ body, .md-typeset {
 }
 
 .md-typeset h1 {
+  font-size: 2.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
   font-weight: 700;
-  letter-spacing: -0.02em;
-  font-size: 2.2rem;
+  color: var(--grc-ink);
 }
 
-/* Section headers styled like ldubose.com's .section-label + .section-title pairing:
-   an uppercase tracked accent eyebrow, then a bold display heading. */
 .md-typeset h2 {
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  font-size: 1.2rem;
-  margin-top: 2.4rem;
-  padding-top: 1.6rem;
-  border-top: 1px solid #1C1F2E;
-  position: relative;
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  margin-top: 3rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px solid var(--grc-border);
+  color: var(--grc-ink);
 }
 
 .md-typeset h3 {
+  font-size: 1.05rem;
   font-weight: 600;
-  font-size: 0.95rem;
-  color: var(--md-default-fg-color);
+  color: var(--grc-ink);
 }
 
-/* Muted body copy, like .hero-sub / .about-body */
 .md-typeset p {
-  color: #C7C9D6;
+  color: var(--grc-muted);
 }
 
 .md-typeset strong {
-  color: var(--md-default-fg-color);
-  font-weight: 500;
+  color: var(--grc-ink);
+  font-weight: 600;
 }
 
-/* Header / nav */
+/* Header */
+
 .md-header {
-  background-color: rgba(10, 10, 15, 0.85);
+  background: var(--grc-bg);
+  color: var(--grc-ink);
   box-shadow: none;
-  border-bottom: 1px solid #1C1F2E;
+  border-bottom: 1px solid var(--grc-border);
+}
+
+.md-header__title,
+.md-header__button {
+  color: var(--grc-ink);
 }
 
 .md-tabs {
-  background-color: #0A0A0F;
-  border-bottom: 1px solid #1C1F2E;
+  background: var(--grc-bg);
+  border-bottom: 1px solid var(--grc-border);
 }
 
-/* Framework/tool pills — matches .tag styling on ldubose.com */
-.md-typeset p code {
-  background-color: #161926;
-  border: 1px solid #1C1F2E;
-  border-radius: 4px;
-  padding: 0.2em 0.6em;
-  font-size: 0.72em;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  color: #9CA3AF;
+.md-tabs__link {
+  color: var(--grc-muted);
+  opacity: 1;
+}
+
+.md-tabs__link--active,
+.md-tabs__link:hover {
+  color: var(--grc-accent);
+}
+
+/* Navigation and sidebars */
+
+.md-nav,
+.md-nav__link {
+  color: var(--grc-muted);
+}
+
+.md-nav__link--active,
+.md-nav__link:hover {
+  color: var(--grc-accent);
 }
 
 /* Links */
+
 .md-typeset a {
-  color: var(--md-accent-fg-color);
+  color: var(--grc-accent);
 }
 
-/* Admonitions (project "before publishing" notes) — card-like, matches .project-card border style */
+.md-typeset a:hover {
+  color: var(--grc-ink);
+}
+
+/* Inline code */
+
+.md-typeset p code {
+  background: var(--grc-accent-soft);
+  border: 1px solid var(--grc-border);
+  border-radius: 5px;
+  padding: 0.15em 0.45em;
+  color: var(--grc-accent);
+}
+
+/* Admonitions */
+
 .md-typeset .admonition,
 .md-typeset details {
-  background-color: #0F1117;
-  border: 1px solid #1C1F2E;
-  border-left: 3px solid var(--md-accent-fg-color);
-  border-radius: 4px;
+  background: var(--grc-surface);
+  border: 1px solid var(--grc-border);
+  border-left: 3px solid var(--grc-accent);
+  border-radius: 10px;
+  box-shadow: none;
 }
 
 .md-typeset .admonition-title,
 .md-typeset summary {
   font-family: "Space Grotesk", sans-serif;
   font-weight: 600;
-  background-color: transparent;
+  background: transparent;
 }
 
 /* Tables */
+
 .md-typeset table:not([class]) {
-  border: 1px solid #1C1F2E;
-  background-color: #0F1117;
-  font-size: 0.7rem;
+  background: var(--grc-surface);
+  border: 1px solid var(--grc-border);
+  font-size: 0.8rem;
 }
 
 .md-typeset table:not([class]) th {
-  background-color: #13151E;
+  background: var(--grc-bg);
   font-family: "Space Grotesk", sans-serif;
   font-weight: 600;
 }
 
 .md-typeset table:not([class]) tr {
-  border-top: 1px solid #1C1F2E;
+  border-top: 1px solid var(--grc-border);
 }
 
-/* Footer */
-.md-footer {
-  background-color: #0F1117;
-  border-top: 1px solid #1C1F2E;
-}
+/* Homepage project grid */
 
-.md-footer-meta {
-  background-color: #0A0A0F;
-}
-
-/* Project card grid on the homepage — matches .project-card on ldubose.com */
-.project-grid {
+.project-grid,
+.grc-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 16px;
-  margin: 1.5rem 0 2.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 2rem 0;
 }
 
-.project-card {
+.project-card,
+.grc-card {
   display: block;
-  background-color: #0A0A0F;
-  border: 1px solid #1C1F2E;
-  border-radius: 6px;
-  padding: 20px;
+  background: var(--grc-surface);
+  border: 1px solid var(--grc-border);
+  border-radius: 12px;
+  padding: 24px;
   text-decoration: none !important;
-  transition: border-color 0.15s ease;
+  transition: transform 0.2s ease, border-color 0.2s ease;
 }
 
-.project-card:hover {
-  border-color: #2A3F9E;
+.project-card:hover,
+.grc-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--grc-accent);
 }
 
-.project-status {
+.project-status,
+.grc-card-label {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.05em;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
+  color: var(--grc-accent);
   margin-bottom: 10px;
 }
 
@@ -191,37 +228,127 @@ body, .md-typeset {
   display: inline-block;
 }
 
-.status-live { color: #10B981; }
-.status-live .status-dot { background: #10B981; }
-.status-dev { color: #F59E0B; }
-.status-dev .status-dot { background: #F59E0B; }
+.status-live {
+  color: #387B59;
+}
 
-.project-card h3 {
+.status-live .status-dot {
+  background: #387B59;
+}
+
+.status-dev {
+  color: #A87930;
+}
+
+.status-dev .status-dot {
+  background: #A87930;
+}
+
+.project-card h3,
+.grc-card h3 {
   font-family: "Space Grotesk", sans-serif;
+  font-size: 1.15rem;
   font-weight: 600;
-  font-size: 15px;
-  color: #F0F2FF;
-  margin: 0 0 8px;
+  color: var(--grc-ink);
+  margin: 0 0 10px;
 }
 
-.project-card p {
-  font-size: 12.5px;
-  color: #9CA3AF !important;
-  line-height: 1.6;
-  margin: 0 0 14px;
+.project-card p,
+.grc-card p {
+  font-size: 0.85rem;
+  color: var(--grc-muted);
+  line-height: 1.75;
 }
 
-.project-tags {
+.project-tags,
+.grc-tags {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
 }
 
-.project-tags span {
-  background-color: #161926;
-  border: 1px solid #1C1F2E;
-  border-radius: 4px;
-  padding: 3px 8px;
-  font-size: 10.5px;
-  color: #6B7280;
+.project-tags span,
+.grc-tag {
+  background: var(--grc-bg);
+  border: 1px solid var(--grc-border);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.72rem;
+  color: var(--grc-muted);
 }
+
+/* Homepage hero */
+
+.grc-hero {
+  padding: 2.5rem 0 3rem;
+}
+
+.grc-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--grc-accent);
+}
+
+.grc-hero h1 {
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  line-height: 1.12;
+  letter-spacing: -0.05em;
+  max-width: 900px;
+  margin: 1rem 0;
+}
+
+.grc-lead {
+  max-width: 720px;
+  font-size: 1.05rem;
+  color: var(--grc-muted);
+}
+
+.grc-card-link {
+  font-weight: 600;
+  color: var(--grc-accent);
+}
+
+/* Callout */
+
+.grc-callout {
+  background: var(--grc-accent-soft);
+  border-left: 3px solid var(--grc-accent);
+  padding: 1.5rem;
+  border-radius: 0 10px 10px 0;
+  margin: 2rem 0;
+}
+
+/* Footer */
+
+.md-footer {
+  background: #EDEFEF;
+  color: var(--grc-muted);
+}
+
+.md-footer-meta {
+  background: var(--grc-bg);
+}
+
+/* Responsive */
+
+@media screen and (max-width: 700px) {
+  .project-grid,
+  .grc-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .grc-hero {
+    padding: 1rem 0 2rem;
+  }
+
+  .grc-hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .md-typeset h1 {
+    font-size: 2rem;
+  }
+}
+q
