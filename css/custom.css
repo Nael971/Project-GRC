@@ -1,0 +1,96 @@
+
+/* GRC Portfolio - Minimal theme */
+
+:root {
+  --grc-bg: #f7f7f5;
+  --grc-white: #ffffff;
+  --grc-ink: #1f2933;
+  --grc-muted: #647381;
+  --grc-accent: #55766b;
+  --grc-border: #dde3e1;
+}
+
+/* Background and text */
+.md-main,
+.md-content,
+.md-typeset {
+  background-color: var(--grc-bg);
+}
+
+.md-typeset {
+  color: var(--grc-ink);
+  font-size: 0.85rem;
+  line-height: 1.8;
+}
+
+/* Header */
+.md-header {
+  background-color: var(--grc-bg);
+  color: var(--grc-ink);
+  box-shadow: none;
+  border-bottom: 1px solid var(--grc-border);
+}
+
+.md-header__title,
+.md-header__button {
+  color: var(--grc-ink);
+}
+
+/* Top navigation */
+.md-tabs {
+  background-color: var(--grc-bg);
+  border-bottom: 1px solid var(--grc-border);
+}
+
+.md-tabs__link {
+  color: var(--grc-muted) !important;
+  opacity: 1 !important;
+}
+
+.md-tabs__link--active {
+  color: var(--grc-accent) !important;
+  font-weight: 600;
+}
+
+/* Headings */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3 {
+  color: var(--grc-ink);
+}
+
+.md-typeset h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.md-typeset h2 {
+  border-bottom: 1px solid var(--grc-border);
+  padding-bottom: 0.5rem;
+}
+
+/* Links */
+.md-typeset a {
+  color: var(--grc-accent);
+}
+
+/* Cards */
+.md-typeset .admonition,
+.md-typeset details {
+  background: var(--grc-white);
+  border: 1px solid var(--grc-border);
+  box-shadow: none;
+  border-radius: 10px;
+}
+
+/* Footer */
+.md-footer {
+  background: #e9ecea;
+}
+
+/* Mobile */
+@media screen and (max-width: 700px) {
+  .md-typeset h1 {
+    font-size: 2rem;
+  }
+}
