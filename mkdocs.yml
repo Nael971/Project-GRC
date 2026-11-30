@@ -24,6 +24,8 @@ theme:
     - search.highlight
     - content.code.copy
 
+extra_css:
+  - css/custom.css
 
 nav:
   - Français:
