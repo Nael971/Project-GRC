@@ -1,4 +1,4 @@
-# Hi, I'm LaMeisha DuBose
+# Hi, I'm Naël Morandais
 
 Senior GRC professional building toward a future where compliance isn't a checklist. It's infrastructure.
 
